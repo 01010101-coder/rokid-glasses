@@ -1,0 +1,7 @@
+{
+  "name": "hello-hud",
+  "version": "1.0.0",
+  "description": "Minimal Rokid Glasses AIUI test agent",
+  "main": "app.js",
+  "dependencies": {}
+}
